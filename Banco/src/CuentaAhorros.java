@@ -47,8 +47,9 @@ public class CuentaAhorros extends CuentaBancaria {
 
     public void realizarRetiro(double monto, boolean esUrgente) {
         double saldoActual = getSaldo() - monto;
+
         if (esUrgente && saldoActual < saldoMinimo) {
-           setSaldo( saldoActual - calcularComision());
+           saldoActual -= calcularComision();
         }
         setSaldo(saldoActual);
     }

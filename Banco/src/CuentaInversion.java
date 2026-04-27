@@ -17,6 +17,7 @@ public class CuentaInversion extends CuentaBancaria{
         return base + " Plazo : " + plazoMeses +" Meses - Tasa anual: " + tasaAnual + "%";
     }
 
+    @Override
     public double calcularComision(){
         return penalizacionRetiroAnticipado;
     }

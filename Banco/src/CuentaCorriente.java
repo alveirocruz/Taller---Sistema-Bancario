@@ -23,8 +23,10 @@ public class CuentaCorriente extends CuentaBancaria{
     @Override
     public void realizarRetiro(double monto) {
         double saldoActual = getSaldo() - monto;
+
         if (saldoActual < limiteSobreGiro){
             System.out.println("El retiro no es posible, supera el limite de sobregiro!");
+            return;
         }
         setSaldo(saldoActual - comisionPorTransaccion);
 

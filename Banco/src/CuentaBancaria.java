@@ -32,7 +32,7 @@ public class CuentaBancaria {
         return saldo;
     }
 
-    public void setSaldo(double saldo) {
+    protected void setSaldo(double saldo) {
         this.saldo = saldo;
     }
 
@@ -45,7 +45,7 @@ public class CuentaBancaria {
     }
 
     public void realizarRetiro(double monto){
-         setSaldo(this.saldo -monto);
+        setSaldo(getSaldo() - monto);
     }
 
 
